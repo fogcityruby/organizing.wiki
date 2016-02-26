@@ -6,8 +6,8 @@ Sample letter for asking for sponsorship & hosting:
 > SF.rb is a new Ruby user group in San Francisco, and we're looking for hosts and sponsors! Do you think  \[COMPANY\] would be interested?
 
 > Here's what we're thinking:
-> * RSVP limit of 75 people, expected attendance of 40-50 people
-> * 6:30-8:30pm on \[INSERT DATE HERE\]
+> * RSVP limit of 75 people, expected attendance of 50-60 people
+> * 6:30-9:00pm on \[INSERT DATE HERE\]
 > * We will have volunteers to handle check in downstairs as needed for security
 > * Happy to put \[COMPANY'S\] logo on the Meetup event and give  \[COMPANY\] five minutes to pitch whatever they want, in exchange for  \[COMPANY'S\] hosting and buying us dinner :D
 
