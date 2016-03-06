@@ -10,6 +10,7 @@ These were gathered from attendees & SF.rb organizers!
 * Upgrading to Ruby 2.3.0
 * What's new in Rails 5
 * Where do you get your Ruby news? 
+* Deploying stuff with Capistrano
 
 ---
 
