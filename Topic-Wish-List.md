@@ -8,7 +8,6 @@ These were gathered from attendees & SF.rb organizers!
 * Comparing and contrasting across Ruby implementations like MRI, JRuby
 * Building good gems
 * Upgrading to Ruby 2.3.0
-* What's new in Rails 5
 * Where do you get your Ruby news? 
 * Deploying stuff with Capistrano
 
