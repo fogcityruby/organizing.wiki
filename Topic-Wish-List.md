@@ -1,7 +1,7 @@
 These were gathered from attendees & SF.rb organizers!
 
 * System boundaries and database IDs
-* Ruby for non-Rails projects
+* Alternative frameworks to Rails
 * Metaprogramming
 * Rspec
 * Code smells in Ruby
