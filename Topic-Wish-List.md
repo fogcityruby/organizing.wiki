@@ -1,4 +1,4 @@
-These were gathered from attendees & SF.rb organizers!
+These were gathered from attendees & Fog City Ruby organizers!
 
 * System boundaries and database IDs
 * Alternative frameworks to Rails
@@ -13,4 +13,4 @@ These were gathered from attendees & SF.rb organizers!
 
 ---
 
-It's not really reflected above, but we also love process, people, and other Ruby-adjacent topics! Submit your proposal here: http://tinyurl.com/sf-rb-cfp.
+It's not really reflected above, but we also love process, people, and other Ruby-adjacent topics! Submit your proposal here: http://tinyurl.com/fogcityruby.
